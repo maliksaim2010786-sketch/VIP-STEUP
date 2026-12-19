@@ -1,0 +1,6 @@
+{
+  "name": "VIP SETUP - Premium Restaurant",
+  "description": "Extraordinary homepage for VIP SETUP, the premier restaurant brand associated with Mustafa Hanif, featuring burgers, fast food, signature specials, menu, deals, story, gallery, customer reviews, and direct ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
